@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CS364_Project7/1.0.0": {
+        "runtime": {
+          "CS364_Project7.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CS364_Project7/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

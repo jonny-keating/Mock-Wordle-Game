@@ -1,0 +1,309 @@
+﻿<!--
+/*****************************************************************************
+* File Name:       MainWindow.xaml
+* Project:         CS364_Project7
+* Author:          Jonny Keating & Carter Whitaker
+* Date Created:    04/30/2025
+* Description:     This file displays the base elements necessary for the
+*                  game.
+*****************************************************************************/
+-->
+<Window 
+        x:Class="CS364_Project7.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CS364_Project7"
+        mc:Ignorable="d"
+        Title="KeyWord" Height="800" Width="650"
+        KeyDown="KeyPressed">
+  
+    <!-- Window Content -->
+    <Grid Background="WhiteSmoke">
+        
+        <!-- Header -->
+        <Grid Name="Header" Height="125" VerticalAlignment="Top" Background="#FF424242">
+            <Image Source="/KeyWordLogo_120x120.png" Width="100" Height="100"/>
+            <Border Height="50" Width="50" Margin="12.5" HorizontalAlignment="Right" VerticalAlignment="Top">
+                <Button Content="X" FontSize="25" FontFamily="Arial Rounded MT Bold" Background="#FFE55F5F" Foreground="#FF424242" Click="CloseGame" BorderBrush="{x:Null}"/>
+            </Border>
+            <Border Height="50" Width="50" Margin="12.5" HorizontalAlignment="Left" VerticalAlignment="Top">
+                <Button Content="&#x21bb;" FontSize="30" FontFamily="Arial Rounded MT Bold" Background="White" Foreground="#FF424242" Click="RestartGame" BorderBrush="{x:Null}"/>
+            </Border>
+        </Grid>
+        
+        <!-- Squares that hold the guesses -->
+        <Grid Name="Guesses" Background="WhiteSmoke" UseLayoutRounding="True" Height="335" Width="280" Margin="0 150 0 0" VerticalAlignment="Top">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="*" />
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            
+            <!-- Row 1 -->
+            <Border Grid.Row="0" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="0" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="0" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="0" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="0" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+
+            <!-- Row 2 -->
+            <Border Grid.Row="1" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="1" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+
+            <!-- Row 3 -->
+            <Border Grid.Row="2" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="2" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="2" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="2" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="2" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+
+            <!-- Row 4 -->
+            <Border Grid.Row="3" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="3" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="3" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="3" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="3" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+
+            <!-- Row 5 -->
+            <Border Grid.Row="4" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="4" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="4" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="4" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="4" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+
+            <!-- Row 6 -->
+            <Border Grid.Row="5" Grid.Column="0" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="5" Grid.Column="1" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="5" Grid.Column="2" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="5" Grid.Column="3" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+            <Border Grid.Row="5" Grid.Column="4" Width="50" Height="50" BorderThickness="3" BorderBrush="Gray" Margin="3">
+                <TextBlock Text="" Foreground="Black" FontSize="20" FontWeight="Bold" TextAlignment="Center" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+            </Border>
+        </Grid>
+
+        <!-- Message Popups -->
+        <Border Name="PopupMessage" Background="Black" Padding="10" HorizontalAlignment="Center" VerticalAlignment="Top"  Opacity="0.9" Margin="0,290,0,0" Visibility="Collapsed">
+            <TextBlock Name="PopupMessageT" Text="" Foreground="White" FontSize="28" FontWeight="Bold" TextAlignment="Center"/>
+        </Border>
+        <Border Name="WordMessage" Background="Black" Padding="10" HorizontalAlignment="Center" VerticalAlignment="Top"  Opacity="0.9" Visibility="Collapsed" Margin="0,105,0,0">
+            <TextBlock Name="WordMessageT" Text="WORD NOT IN LIST" Foreground="White" FontSize="12" FontWeight="Bold" TextAlignment="Center"/>
+        </Border>
+
+        <!-- The UI Keyboard -->
+        <Grid Name="UIKeyboard" Height="180" Width="550" Margin="0 525 0 0" VerticalAlignment="Top">
+
+
+
+            <!-- Keboard Row 1 -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+                <RowDefinition Height="*" />
+            </Grid.RowDefinitions>
+            <Grid Grid.Row="0">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                </Grid.ColumnDefinitions>
+                <Border Name="Q"  Grid.Column="0" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="Q" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="W"  Grid.Column="1" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="W" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="E"  Grid.Column="2" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="E" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="R"  Grid.Column="3" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="R" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="T"  Grid.Column="4" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="T" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="Y"  Grid.Column="5" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="Y" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="U"  Grid.Column="6" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="U" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="I"  Grid.Column="7" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="I" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="O"  Grid.Column="8" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="O" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="P"  Grid.Column="9" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="P" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+            </Grid>
+
+            <!-- Keboard Row 2 -->
+            <Grid Grid.Row="1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="25" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="25" />
+                </Grid.ColumnDefinitions>
+                <Border Name="A"  Grid.Column="1" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="A" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="S"  Grid.Column="2" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="S" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="D"  Grid.Column="3" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="D" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="F"  Grid.Column="4" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="F" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="G"  Grid.Column="5" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="G" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="H"  Grid.Column="6" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="H" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="J"  Grid.Column="7" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="J" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="K"  Grid.Column="8" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="K" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="L"  Grid.Column="9" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="L" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+            </Grid>
+
+            <!-- Keboard Row 3 -->
+            <Grid Grid.Row="2">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="80" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="*" />
+                    <ColumnDefinition Width="80" />
+                </Grid.ColumnDefinitions>
+
+                <Border Name="EnterButton" Grid.Column="0" Width="70" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="ENTER" FontSize="15" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="Z"  Grid.Column="1" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="Z" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="X"  Grid.Column="2" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="X" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="C"  Grid.Column="3" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="C" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="V"  Grid.Column="4" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="V" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="B"  Grid.Column="5" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="B" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="N"  Grid.Column="6" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="N" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="M"  Grid.Column="7" Width="45" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="M" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+                <Border Name="BackspaceButton" Grid.Column="8" Width="70" Height="55" CornerRadius="6" Background="Gray" HorizontalAlignment="Center" VerticalAlignment="Center" MouseLeftButtonDown="UIKeyPressed">
+                    <TextBlock Text="&#x232B;" FontSize="20" FontWeight="Bold" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White" />
+                </Border>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>
